@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #111111;
+  background:
+    radial-gradient(circle at top left, rgba(194, 232, 18, 0.24), transparent 28%),
+    radial-gradient(circle at right, rgba(11, 110, 79, 0.08), transparent 32%),
+    linear-gradient(180deg, #f4f5f7 0%, #edf0f3 100%);
+  font-family: "Avenir Next", "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: #111111;
+  background: transparent;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.font-display {
+  font-family: "Avenir Next Condensed", "Avenir Next", "Segoe UI", sans-serif;
+}

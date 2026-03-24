@@ -1,0 +1,5 @@
+Please create a new hire request for NordicLedger AB (company ID C002).
+
+We are hiring a new QA Engineer into Engineering. Start date should be 2026-06-02, working location is Stockholm, and the planned annual salary is EUR 78,000.
+
+The hiring manager has already approved opening the role and wants the onboarding workflow started.

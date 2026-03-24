@@ -1,0 +1,5 @@
+Please process a payroll correction for Ingrid Lindgren (employee ID E0009) at ArcticApps Oy (company ID C001).
+
+Her annual salary in the payroll system is currently recorded incorrectly. Please correct it from EUR 68,512 to EUR 68,950 effective 2026-04-01.
+
+This is a payroll data correction, not a discretionary raise. The payroll operations team already confirmed the correction against the signed compensation record.
