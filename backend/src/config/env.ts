@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { redactValue } from "../utils/redaction";
 
 const commaSeparatedUrlsSchema = z.string().min(1).transform((value, context) => {
   const urls = value
@@ -83,7 +84,10 @@ const envSchema = z.object({
 const parsedEnv = envSchema.safeParse(process.env);
 
 if (!parsedEnv.success) {
-  console.error("Invalid environment configuration", parsedEnv.error.flatten().fieldErrors);
+  console.error(
+    "Invalid environment configuration",
+    redactValue(parsedEnv.error.flatten().fieldErrors)
+  );
   process.exit(1);
 }
 

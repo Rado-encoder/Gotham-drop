@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
 
 import { apiClient } from "../api/client";
 import type { ProcessRunResponse, WorkflowStep } from "../api/types";
@@ -96,6 +96,7 @@ const markWorkflowStep = (
   );
 
 export function UserPage() {
+  const requestTextareaRef = useRef<HTMLTextAreaElement | null>(null);
   const [selectedUserId, setSelectedUserId] = useState("u-analyst-1");
   const [customUserId, setCustomUserId] = useState("");
   const [inputText, setInputText] = useState("");
@@ -163,6 +164,14 @@ export function UserPage() {
     setSelectedFileName(null);
     setInputText(example.inputText);
     setError(null);
+
+    window.requestAnimationFrame(() => {
+      requestTextareaRef.current?.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+      });
+      requestTextareaRef.current?.focus();
+    });
   };
 
   const handleSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
@@ -360,6 +369,7 @@ export function UserPage() {
                     </span>
                   </div>
                   <textarea
+                    ref={requestTextareaRef}
                     value={inputText}
                     onChange={(event) => {
                       setInputText(event.target.value);
